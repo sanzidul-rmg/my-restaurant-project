@@ -1,0 +1,8 @@
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+</style>
+/* font-family: "Work Sans", sans-serif; */font-family: "Work Sans", sans-serif;
+#hero {
+    height: 615px;
+   background-image: url("../make-essential-UI-components-Resources/assets/hero-bg.png");
+}
